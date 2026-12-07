@@ -52,11 +52,13 @@ If this repository is useful for your research and you use it, please cite.
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@article{,
-  author    = {Tahmina Khanam, Hamid Laga, Mohammed Bennamoun, Guanjin Wang, Ferdous Sohel, Farid Boussaid, and Anuj Srivastava},
-  title     = {TreeSRNF: Square-Root Normal Fields for Generative Modelling of the Geometric and Structural Variability in Tree-like 3D Objects.},
-  journal   = {},
-  year      = {},
+    <pre><code>@inproceedings{khanam2026treesrnf,
+  title={TreeSRNF: Square-Root Normal Fields for Generative Modelling of the Geometric and Structural Variability in Tree-Like 3D Objects},
+  author={Khanam, Tahmina and Laga, Hamid and Bennamoun, Mohammed and Wang, Guanjin and Sohel, Ferdous and Boussaid, Farid and Srivastava, Anuj},
+  booktitle={European Conference on Computer Vision},
+  pages={1--18},
+  year={2026},
+  organization={Springer}
 }</code></pre>
   </div>
 </section>
